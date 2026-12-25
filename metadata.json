@@ -1,0 +1,8 @@
+{
+  "name": "Remix Noor Quran",
+  "description": "Holy Quran reader and audio recitation with Urdu, Pashto, and English translations alongside Anbiya k Waqia (Stories of the Prophets).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
